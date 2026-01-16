@@ -50,7 +50,7 @@ def main():
         raise RuntimeError("Could not fetch from {}".format(source))
 
     # Attempt to infer the right quantization and quantize if succesfull.
-    quant = number.infer_quantization_from_numbers([s.price for s in sprices])
+    quant = number.infer_quantum_from_list([s.price for s in sprices])
     if quant:
         sprices = [sprice._replace(price=sprice.price.quantize(quant))
                    for sprice in sprices]
