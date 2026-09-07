@@ -6,6 +6,15 @@ assets, as recorded by Beancount, fed directly from a Beancount file.
 See this document for details:
 https://docs.google.com/document/d/1nPsMIunLnDvdsg6TSsd0PZb7jngojNpFlqnaX36WRp8/
 
+## Fork Changes
+
+I found that the calculations were always failing since [this change](https://github.com/beancount/beancount/commit/47bfa2fa90c46d41fc84c9d225db3c26abf4c76f)
+was implemented 6 years ago. This repo goes back to using `infer_quantum_from_list`
+instead of `infer_quantization_from_numbers` as this seems to work for me.
+
+This may need revisiting in the future.
+
+
 ## Scripts
 
 There are three related scripts:
